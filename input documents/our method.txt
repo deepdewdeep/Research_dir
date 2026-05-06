@@ -1,0 +1,24 @@
+we want to differentiate ADHD vs ASD
+
+So there is a need to differentiate ADHD versus ASD. ASD means autism. So the approach is this, the current working approach is we have a IR-based eye tracker mounted on laptop, and the patients or the subjects are instructed to, the idea is to use the machine learning model to use the eye tracking data. So the subject is intended to work, look on work on some tasks, cognitive tasks, some may be called emotion recognition, some may be called oddball tasks. So the basic idea is that there is, in the screen there are some things playing, sometimes the player have to interact. So it plays three, four facial emotions. So at one time it plays only one, and it detects something like this. So first, so what first happens is, first you have to do this. You have to do the, like there are four emotion segments, time segments. Let's say in the anger segment, the main target image is played is anger emotion face. Then there are other three distractors. So let's say randomly, it is played, it is ensured to play 21 images of the main block, which is anger. Then other distractor emotions are placed scattered. So from each class, there is seven. So this happens for the four, all the four blocks. So during the target, so during each phase, there is a main target that should be when we see that we have to press it. So we are trying to gather the information of the eye movements, involuntary eye movements here, which are we are focusing on pupil, pupil dilation and other involuntary eye movements like the synkony and vergence. During the, there is a cognitive task for the player to do. So the assumption is there is a considerable amount of differentiation. explored in the explained and expressed in the behavioral data as well as eye data. So, we are trying to like find out some initial discriminatory cues by maybe handpicking various things, visualizations. We tried, we tried to, first we tried isolating the trial parts, onset of the trial, and in each trial, what is the, these, we have time series data of the pupil dilation as well as eye synchrony or eye data, eye vergence of pupil. So these are the things expressed here.
+So here, now you know what is the basic idea, what is the basic current context.
+
+Facial emotion task
+Subjects completed a Facial Emotion Recognition task (De Sonneville
+et al., 2002; Oerlemans et al., 2014) that consisted of 4 blocks of 42 trials
+each. In each block, one emotion was the target and the other emotions
+distractors. Participants were required to detect the target emotion
+among distractors by clicking on the corresponding arrow on the
+keyboard. Participant had to refrain from responding when a distractor
+emotion was presented. We used the following facial emotions: Anger,
+Fear, Surprise, and Disgust (Fig. 1). Before starting each block, the target
+emotion was written on the screen. Within one block, 21 trials (50%)
+showed a photograph with the target emotion and 21 trials with photographs
+displaying the remaining 3 emotions as distractors. There were 7
+trials for each distractor emotion. For example, if the target emotion was
+Anger, then 21 trials showed an angry face and 21 distractor trials
+showed Fear (N ¼ 7), Disgust (N ¼ 7), and Surprise (N ¼ 7). The presentation
+of the pictures was randomized with gender balanced across
+emotions. Within a block, face images were never repeated. Each picture
+was presented for 3s followed by a grey mask for 1s. The next trial started
+automatically. Feedback was not given to the participant.
