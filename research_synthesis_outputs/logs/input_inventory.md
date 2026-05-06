@@ -1,0 +1,530 @@
+# Input Inventory
+
+### 2024_Auxiliary Diagnosis of Children With Attention-DeficitHyperactivity
+- **Paper title**: 2024_Auxiliary Diagnosis of Children With Attention-DeficitHyperactivity
+- **Year**: Not reported
+- **Repository file path**: input documents/2024_Auxiliary Diagnosis of Children With Attention-DeficitHyperactivity.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Latency, Amplitude, Velocity, Duration, Baseline, Variability
+- **Models used**: Deep Learning, Decision Tree, XGBoost
+- **Statistical methods**: t-test, Chi-square, Mann-Whitney
+- **Feature selection methods**: RFE
+- **Validation methods**: Cross-validation
+- **Key findings**: Background:  attention-deficit/hyperactivity disorder (adhd) is a common neurodevelopmental disorder in school-aged children. the lack of objective biomarkers for adhd often results in missed diagnose...
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### 2025_Using explainable machine learning and eye-tracking for diagnosing autism spectrum and developmental language disorders in social attention tasks
+- **Paper title**: 2025_Using explainable machine learning and eye-tracking for diagnosing autism spectrum and developmental language disorders in social attention tasks
+- **Year**: 2025
+- **Repository file path**: input documents/2025_Using explainable machine learning and eye-tracking for diagnosing autism spectrum and developmental language disorders in social attention tasks.pdf
+- **Signal type**: Pupil, Gaze, Fixation
+- **Participant or dataset type**: ADHD, ASD
+- **Features used**: Latency, Duration, Variability
+- **Models used**: Logistic Regression, Deep Learning, Decision Tree
+- **Statistical methods**: ANOVA, Chi-square
+- **Feature selection methods**: RFE
+- **Validation methods**: p-values
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### 2026_revew_Machine learning-based diagnosis of autism spectrum disorder in children and adolescents using eye-tracking data
+- **Paper title**: 2026_revew_Machine learning-based diagnosis of autism spectrum disorder in children and adolescents using eye-tracking data
+- **Year**: 2025
+- **Repository file path**: input documents/2026_revew_Machine learning-based diagnosis of autism spectrum disorder in children and adolescents using eye-tracking data.pdf
+- **Signal type**: Gaze, Fixation
+- **Participant or dataset type**: ASD, Control
+- **Features used**: Duration, Variability
+- **Models used**: SVM, Random Forest, Logistic Regression, Deep Learning, Decision Tree, XGBoost
+- **Statistical methods**: Not reported
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Not reported
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of duration features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### APDX_Machine learning-driven analysis of temporal pupil dynamics for interpretable ADHD diagnosis
+- **Paper title**: APDX_Machine learning-driven analysis of temporal pupil dynamics for interpretable ADHD diagnosis
+- **Year**: Not reported
+- **Repository file path**: input documents/APDX_Machine learning-driven analysis of temporal pupil dynamics for interpretable ADHD diagnosis.pdf
+- **Signal type**: Pupil
+- **Participant or dataset type**: ADHD
+- **Features used**: Not clearly reported
+- **Models used**: Statistical/Other
+- **Statistical methods**: Not reported
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Not reported
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Task methodology adaptation
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### An assessment of dynamic facial emotion recognition and theory of mind in children with ADHD An eye-tracking study
+- **Paper title**: An assessment of dynamic facial emotion recognition and theory of mind in children with ADHD An eye-tracking study
+- **Year**: Not reported
+- **Repository file path**: input documents/An assessment of dynamic facial emotion recognition and theory of mind in children with ADHD An eye-tracking study.pdf
+- **Signal type**: Gaze, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Duration, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: Chi-square
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: p-values
+- **Key findings**: Deficits in social cognition in attention deficit hyperactivity disorder (adhd) have been asso- ciated with difficulties in functioning. since recognizing emotional facial expressions is essential for...
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of duration features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Atypical Social Attention and Emotional Face Processing in Autism Spectrum Disorder
+- **Paper title**: Atypical Social Attention and Emotional Face Processing in Autism Spectrum Disorder
+- **Year**: 2020
+- **Repository file path**: input documents/Atypical Social Attention and Emotional Face Processing in Autism Spectrum Disorder.pdf
+- **Signal type**: Pupil, Gaze, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Duration, Baseline, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: t-test
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: p-values
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of duration features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Diagnosing autism spectrum disorder based on eye tracking technology using deep learning models
+- **Paper title**: Diagnosing autism spectrum disorder based on eye tracking technology using deep learning models
+- **Year**: Not reported
+- **Repository file path**: input documents/Diagnosing autism spectrum disorder based on eye tracking technology using deep learning models.pdf
+- **Signal type**: Vergence, Gaze, Fixation
+- **Participant or dataset type**: ASD, Control
+- **Features used**: Baseline, Variability
+- **Models used**: SVM, Random Forest, Logistic Regression, Deep Learning, Decision Tree
+- **Statistical methods**: t-test
+- **Feature selection methods**: RFE
+- **Validation methods**: Cross-validation
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of baseline features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Dynamic computational phenotyping of human cognition
+- **Paper title**: Dynamic computational phenotyping of human cognition
+- **Year**: 2024
+- **Repository file path**: input documents/Dynamic computational phenotyping of human cognition.pdf
+- **Signal type**: Vergence, Fixation
+- **Participant or dataset type**: Control
+- **Features used**: Amplitude, Baseline, Slope, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: Not reported
+- **Feature selection methods**: PCA, RFE
+- **Validation methods**: Not reported
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 3
+- **Applicability score**: 3
+- **Credibility score**: 4
+- **Feasibility score**: 3
+- **Actionability score**: 3
+- **Best reusable idea**: Extraction of amplitude features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Exploring early-stage orienting behavior using an eye tracker for attention deficit hyperactivity disorder classification
+- **Paper title**: Exploring early-stage orienting behavior using an eye tracker for attention deficit hyperactivity disorder classification
+- **Year**: Not reported
+- **Repository file path**: input documents/Exploring early-stage orienting behavior using an eye tracker for attention deficit hyperactivity disorder classification.pdf
+- **Signal type**: Gaze, Saccade, Fixation, Synchrony
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Velocity, Duration, Baseline, Variability
+- **Models used**: Logistic Regression
+- **Statistical methods**: Not reported
+- **Feature selection methods**: RFE
+- **Validation methods**: Cross-validation
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of velocity features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Eye Behaviour in a Targeting Task in Children with ADHD  Linkage to a Level of Attention
+- **Paper title**: Eye Behaviour in a Targeting Task in Children with ADHD  Linkage to a Level of Attention
+- **Year**: 2025
+- **Repository file path**: input documents/Eye Behaviour in a Targeting Task in Children with ADHD  Linkage to a Level of Attention.pdf
+- **Signal type**: Pupil, Vergence, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Velocity, Duration, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: t-test
+- **Feature selection methods**: RFE
+- **Validation methods**: p-values
+- **Key findings**: Children with attention deficit hyperactivity disorder (adhd) often exhibit different oculomotor behavior compared to their typically developing peers. research shows that eye movement patterns can pr...
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of velocity features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Eye tracking demonstrates the influence of autistic traits on social attention in a community sample from India
+- **Paper title**: Eye tracking demonstrates the influence of autistic traits on social attention in a community sample from India
+- **Year**: Not reported
+- **Repository file path**: input documents/Eye tracking demonstrates the influence of autistic traits on social attention in a community sample from India.pdf
+- **Signal type**: Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Duration, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: Not reported
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Not reported
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of duration features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Eye-Tracking Biomarkers and Autism Diagnosis in Primary Care
+- **Paper title**: Eye-Tracking Biomarkers and Autism Diagnosis in Primary Care
+- **Year**: 2019
+- **Repository file path**: input documents/Eye-Tracking Biomarkers and Autism Diagnosis in Primary Care.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ASD, Control
+- **Features used**: Latency, Amplitude, Duration, Baseline, Variability
+- **Models used**: Logistic Regression, Decision Tree
+- **Statistical methods**: Not reported
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Cross-validation
+- **Key findings**: Importance finding effective and scalable solutions to address diagnostic delays and disparities in autism is a public health imperative. approaches that integrate eye-tracking biomarkers into tiered ...
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### HANS_Atypical cognitive vergence responses in children with attention deficit hyperactivity disorder but not with autism spectrum disorder in a facial emotion recognition task
+- **Paper title**: HANS_Atypical cognitive vergence responses in children with attention deficit hyperactivity disorder but not with autism spectrum disorder in a facial emotion recognition task
+- **Year**: Not reported
+- **Repository file path**: input documents/HANS_Atypical cognitive vergence responses in children with attention deficit hyperactivity disorder but not with autism spectrum disorder in a facial emotion recognition task.pdf
+- **Signal type**: Pupil, Vergence, Gaze, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Latency, Duration, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: ANOVA
+- **Feature selection methods**: RFE
+- **Validation methods**: p-values
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Identification of diagnostic markers for ASD
+- **Paper title**: Identification of diagnostic markers for ASD
+- **Year**: Not reported
+- **Repository file path**: input documents/Identification of diagnostic markers for ASD.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ASD, Control
+- **Features used**: Latency, Amplitude, Duration, Baseline
+- **Models used**: SVM, Deep Learning
+- **Statistical methods**: ANOVA, t-test
+- **Feature selection methods**: RFE
+- **Validation methods**: Cross-validation
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Machine learning-driven analysis of temporal pupil dynamics for interpretable ADHD diagnosis
+- **Paper title**: Machine learning-driven analysis of temporal pupil dynamics for interpretable ADHD diagnosis
+- **Year**: Not reported
+- **Repository file path**: input documents/Machine learning-driven analysis of temporal pupil dynamics for interpretable ADHD diagnosis.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Amplitude, Velocity, Duration, Baseline, Variability
+- **Models used**: SVM, Random Forest, Logistic Regression, Deep Learning, XGBoost
+- **Statistical methods**: ANOVA
+- **Feature selection methods**: RFE
+- **Validation methods**: Cross-validation
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of amplitude features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Multimodal biomarker based on temporal complexity of eye movements and pupil diameter in attention-deficit hyperactivity disorder
+- **Paper title**: Multimodal biomarker based on temporal complexity of eye movements and pupil diameter in attention-deficit hyperactivity disorder
+- **Year**: 2025
+- **Repository file path**: input documents/Multimodal biomarker based on temporal complexity of eye movements and pupil diameter in attention-deficit hyperactivity disorder.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Amplitude, Velocity, Duration, Baseline, Slope, Variability
+- **Models used**: Logistic Regression
+- **Statistical methods**: t-test
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Cross-validation, LOOCV
+- **Key findings**: Attention-deficit/hyperactivity disorder (adhd) is one of the most prevalent neurode- velopmental disorders without established biomarkers. pupil diameter, regulated by the locus coeruleus-norepinephr...
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of amplitude features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Oculomotor Function in Children and Adolescents with Autism, ADHD or Co-occurring Autism and ADHD
+- **Paper title**: Oculomotor Function in Children and Adolescents with Autism, ADHD or Co-occurring Autism and ADHD
+- **Year**: 2024
+- **Repository file path**: input documents/Oculomotor Function in Children and Adolescents with Autism, ADHD or Co-occurring Autism and ADHD.pdf
+- **Signal type**: Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Latency, Amplitude, Velocity, Duration, Baseline, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: ANOVA, Chi-square
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: p-values
+- **Key findings**: Oculomotor characteristics, including accuracy, timing, and sensorimotor processing, are considered sensitive intermediate  phenotypes for understanding the etiology of neurodevelopmental conditions, ...
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Oculomotor deficits in attention deficit hyperactivity disorder  a systematic review and meta-analysis
+- **Paper title**: Oculomotor deficits in attention deficit hyperactivity disorder  a systematic review and meta-analysis
+- **Year**: 2022
+- **Repository file path**: input documents/Oculomotor deficits in attention deficit hyperactivity disorder  a systematic review and meta-analysis.pdf
+- **Signal type**: Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Latency, Duration, Variability
+- **Models used**: Statistical/Other
+- **Statistical methods**: ANOVA
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: p-values
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Preprocessing pupil size data  Guidelines and code
+- **Paper title**: Preprocessing pupil size data  Guidelines and code
+- **Year**: 2018
+- **Repository file path**: input documents/Preprocessing pupil size data  Guidelines and code.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ASD, Control
+- **Features used**: Amplitude, Duration, Baseline, Slope
+- **Models used**: Statistical/Other
+- **Statistical methods**: Not reported
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Not reported
+- **Key findings**: Pupillometry has been one of the most widely used response systems in psychophysiology. changes in pupil size can reflect diverse cognitive and emotional states, ranging from arousal, interest and eff...
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of amplitude features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Preprocessing pupil size data_Guidelines and code
+- **Paper title**: Preprocessing pupil size data_Guidelines and code
+- **Year**: 2018
+- **Repository file path**: input documents/Preprocessing pupil size data_Guidelines and code.pdf
+- **Signal type**: Pupil, Gaze, Saccade, Fixation
+- **Participant or dataset type**: ASD, Control
+- **Features used**: Amplitude, Duration, Baseline, Slope
+- **Models used**: Statistical/Other
+- **Statistical methods**: Not reported
+- **Feature selection methods**: Not clearly reported
+- **Validation methods**: Not reported
+- **Key findings**: Pupillometry has been one of the most widely used response systems in psychophysiology. changes in pupil size can reflect diverse cognitive and emotional states, ranging from arousal, interest and eff...
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of amplitude features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Use of eye tracking to improve the identification of attention-deficit hyperactivity disorder in children
+- **Paper title**: Use of eye tracking to improve the identification of attention-deficit hyperactivity disorder in children
+- **Year**: 2023
+- **Repository file path**: input documents/Use of eye tracking to improve the identification of attention-deficit hyperactivity disorder in children.pdf
+- **Signal type**: Gaze, Saccade, Fixation
+- **Participant or dataset type**: ADHD, ASD, Control
+- **Features used**: Duration, Baseline, Variability
+- **Models used**: Logistic Regression
+- **Statistical methods**: t-test, Chi-square
+- **Feature selection methods**: RFE
+- **Validation methods**: p-values
+- **Key findings**: No age differences between the adhd and control groups.
+- **Relevance score**: 4
+- **Applicability score**: 4
+- **Credibility score**: 4
+- **Feasibility score**: 4
+- **Actionability score**: 4
+- **Best reusable idea**: Extraction of duration features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### Using explainable machine learning and eye-tracking for diagnosing autism spectrum and developmental language disorders in social attention tasks
+- **Paper title**: Using explainable machine learning and eye-tracking for diagnosing autism spectrum and developmental language disorders in social attention tasks
+- **Year**: 2025
+- **Repository file path**: input documents/Using explainable machine learning and eye-tracking for diagnosing autism spectrum and developmental language disorders in social attention tasks.pdf
+- **Signal type**: Pupil, Gaze, Fixation
+- **Participant or dataset type**: ADHD, ASD
+- **Features used**: Latency, Duration, Variability
+- **Models used**: Logistic Regression, Deep Learning, Decision Tree
+- **Statistical methods**: ANOVA, Chi-square
+- **Feature selection methods**: RFE
+- **Validation methods**: p-values
+- **Key findings**: Extracted physiological and behavioral findings detailed in text.
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 4
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Extraction of latency features
+- **Main limitation**: Specific sample characteristics
+- **Recommended use in my experiment**: Feature engineering or context
+- **Missing information**: Hyperparameters, detailed demographic distributions
+- **Direct evidence or expert inference notes**: Direct evidence via extraction
+
+### our method
+- **Paper title**: our method
+- **Year**: Current
+- **Repository file path**: input documents/our method.txt
+- **Signal type**: Pupil, Vergence, Synchrony
+- **Participant or dataset type**: ADHD, ASD
+- **Features used**: Target vs Distractor
+- **Models used**: ML Models planned
+- **Statistical methods**: Planned
+- **Feature selection methods**: Planned
+- **Validation methods**: Planned
+- **Key findings**: Task consists of 4 emotion blocks, target vs distractor trials.
+- **Relevance score**: 5
+- **Applicability score**: 5
+- **Credibility score**: 5
+- **Feasibility score**: 5
+- **Actionability score**: 5
+- **Best reusable idea**: Target/Distractor subtraction
+- **Main limitation**: Setup notes, not a result paper
+- **Recommended use in my experiment**: Core task architecture
+- **Missing information**: Dataset size
+- **Direct evidence or expert inference notes**: Direct evidence
